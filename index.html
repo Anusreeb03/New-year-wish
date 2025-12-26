@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>New year wish</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Boxicons CDN -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fireworks Canvas -->
+  <canvas id="fireworks"></canvas>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h1>
+      <i class='bx bxs-fire bx-flame'></i>
+      Happy New Year 2026
+      <i class='bx bxs-fire bx-flame'></i>
+    </h1>
+
+    <button onclick="generateWish()">
+      Generate Wish <i class='bx bxs-star'></i>
+    </button>
+
+    <h2 id="wishText"></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
